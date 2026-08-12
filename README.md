@@ -53,7 +53,7 @@ clean task scheduling to everything from 8-bit ATtinys to x86_64
 systems. Available via the official
 [Arduino Library Manager](https://docs.arduino.cc/libraries/copythreads/).
 
-### 🌟 [ATtiny 20-LED Ring]()
+### 🌟 [ATtiny 20-LED Ring](https://github.com/jensh/attiny-20led-ring)
 Award-winning hardware & firmware project
 ([Hackaday Coin Cell Challenge 2018](https://hackaday.io/project/28827-led-ring)).
 An ultra-compact Charlieplexing design driving 20 LEDs independently from
